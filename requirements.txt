@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+python-dotenv
+python-jose[cryptography]
+bcrypt==4.1.3
+passlib[bcrypt]==1.7.4
+python-multipart
+email-validator
+reportlab
